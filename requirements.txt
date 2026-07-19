@@ -1,0 +1,4 @@
+fastmcp
+databricks-sdk
+fastapi
+uvicorn

@@ -1,0 +1,3 @@
+DATABRICKS_HOST = "https://adb-7405608591517246.6.azuredatabricks.net"
+DATABRICKS_TOKEN = "ddc290859c46fd41cc2c8d873e9fd4b2532cf41acfc6ecdfdb27ddba72977129"
+WAREHOUSE_ID = "f5b113a26bdcadd7"
